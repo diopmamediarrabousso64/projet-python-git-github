@@ -1,5 +1,5 @@
 """
-Point d'entrée principal de l'application de Gestion des Employés et des Départements (Mode Console).
+.........Point d'entrée principal de l'application de Gestion des Employés et des Départements (Mode Console).
 """
 
 import sys
