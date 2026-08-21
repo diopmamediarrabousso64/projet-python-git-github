@@ -140,3 +140,4 @@ git push -u origin main
 ## 👨‍💻 Auteur & Licence
 Projet réalisé dans le cadre du cours de développement logiciel Python.
 Licence MIT - Libre de réutilisation et de modification.
+mamme diarra bousso diop & soxna aicha mbengue
