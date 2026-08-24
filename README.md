@@ -131,7 +131,7 @@ git commit -m "feat: Première version stable de l'application de Gestion des Em
 ### 2. Lier et pousser vers un dépôt GitHub distant
 ```bash
 git branch -M main
-git remote add origin https://github.com/votre-compte/ProjetGestionEmployes.git
+git remote add origin https://github.com/diopmamediarrabousso64/ProjetGestionEmployes.git
 git push -u origin main
 ```
 
